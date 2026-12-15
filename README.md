@@ -4,7 +4,7 @@ A simple UdonSharp script to help event hosts block cameras in their world. It d
 
 - [x] optimized (only runs code if the camera is open)
 - [x] no networking
-- [x] not vibe coded
+- [x] not vibe coded (AI was consulted especially for shader help)
 - [x] tested on Quest
 
 Join the [VRChat test world](https://vrchat.com/home/world/wrld_2ee21767-a274-49b4-b045-12e08732355b/info).
